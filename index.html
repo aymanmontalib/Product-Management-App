@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product Management App</title>
+    <title>Products By Designer Sultan</title>
     
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
     <style>
         /* Basic Reset and Typography */
         * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-        body { background-color: #f4f4f9; display: flex; justify-content: center; padding-top: 50px; margin: 0; }
+        body { background-color: #771b1b; display: flex; justify-content: center; padding-top: 50px; margin: 0; }
         
         /* Container Styling */
         .container {
             background: white;
             padding: 2rem;
             border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 6px rgba(255, 255, 255, 0.1);
             width: 90%;
             max-width: 600px;
         }
@@ -35,20 +35,20 @@
         }
         button.add-btn {
             padding: 10px 20px;
-            background-color: #28a745;
-            color: white;
+            background-color: #771b1b;
+            color: rgb(255, 255, 255);
             border: none;
             border-radius: 4px;
             cursor: pointer;
             font-size: 16px;
         }
-        button.add-btn:hover { background-color: #218838; }
+        button.add-btn:hover { background-color: #ffc402; }
 
         /* Table Styling */
         table { width: 100%; border-collapse: collapse; }
         th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
-        th { background-color: #f8f9fa; color: #555; }
-        tr:hover { background-color: #f1f1f1; }
+        th { background-color: #f8f9fa; color: #ffffff; }
+        tr:hover { background-color: #771b1b; }
 
         /* Action Buttons */
         .action-btn {
@@ -61,8 +61,8 @@
         }
         .edit-btn { background-color: #ffc107; color: #333; }
         .edit-btn:hover { background-color: #e0a800; }
-        .delete-btn { background-color: #dc3545; color: white; }
-        .delete-btn:hover { background-color: #c82333; }
+        .delete-btn { background-color: #771b1b; color: white; }
+        .delete-btn:hover { background-color: #771b1b; }
         
         .loading { text-align: center; color: #777; margin-top: 20px; }
     </style>
@@ -70,7 +70,7 @@
 <body>
 
 <div class="container">
-    <h2>Product Management App</h2>
+    <h2>Products by Designer Sultan</h2>
 
     <div class="form-group">
         <input type="text" id="productInput" placeholder="Enter product name..." />
